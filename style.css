@@ -45,10 +45,27 @@ body {
     width: 100%;
     border-radius: 12px;
     text-align: center;
+    position: relative;
 }
 #choice div:hover {
     background-color: blue;
     color: white;
+}
+#choice div::after {
+    content: "";
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    position: absolute;
+    width: 5px;
+    height: 10px;
+    top: 40%;
+    right: 1rem;
+    transform: rotate(40deg);
+    transition: .3s ease;
+}
+#choice div:hover::after {
+    border-right: 3px solid rgb(255, 255, 255);
+    border-bottom: 3px solid rgb(255, 255, 255);
 }
 
 
@@ -59,6 +76,6 @@ body {
 
 /* 
 git add .
-git commit -m "done with the body and looks(css)"
+git commit -m "added the tick and started on JS"
 git push
 */
