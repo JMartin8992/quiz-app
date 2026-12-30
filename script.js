@@ -22,7 +22,7 @@ function showQuestion(){
          let choiceBtn = document.createElement("button");
          choiceBtn.textContent = currentChoice[i];
          choice.append(choiceBtn);
-            //restartBtn.style.display = "none"; // this will hide the button everytime they bring in new qtns
+            //restartBtn.style.display = "none"; // this wAS TO hide the button everytime they bring in new qtns
         
          choiceBtn.addEventListener("click", function(){
             const answer = questions[currentQtn].answer;
@@ -37,7 +37,6 @@ function showQuestion(){
             currentQtn++;
             if(currentQtn < questions.length){
                 showQuestion();
-
             }
             else {
                 qtn.textContent = "Quiz Complete";
