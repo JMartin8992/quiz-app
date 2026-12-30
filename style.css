@@ -19,7 +19,7 @@ body {
     flex-direction: column;
     align-items: center;
     border-radius: 12px;
-    display: none;
+    /* display: none; */
 }
 #progress {
     padding: 6px 6px;
@@ -82,7 +82,7 @@ body {
     align-items: center;
     gap: 1rem;
     border-radius: 12px;
-
+    display: none;
 }
 #resultsPanel h1 {
     color: white;
@@ -109,6 +109,6 @@ body {
 
 /* 
 git add .
-git commit -m "had forgot the results panel so i added it"
+git commit -m "adding JS"
 git push
 */
