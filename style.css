@@ -1,7 +1,55 @@
 * {
     box-sizing: border-box;
 }
-
+body {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    
+}
+#quizContainer {
+    margin: 0 auto;
+    background-color: crimson;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 12px;
+}
+#progress {
+    padding: 6px 6px;
+    background-color: gray;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 12px;
+}
+#qtn {
+    font-weight: bold;
+    font-size: 1.5rem;    
+}
+#choice {
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+#choice div {
+    padding: 1rem;
+    background-color: white;
+    border: 2px solid gray;
+    font-weight: bolder;
+    font-size: .75rem;
+    transition: .3s ease;
+    width: 100%;
+    border-radius: 12px;
+    text-align: center;
+}
+#choice div:hover {
+    background-color: blue;
+    color: white;
+}
 
 
 
@@ -11,6 +59,6 @@
 
 /* 
 git add .
-git commit -m "done with the skeleton(html)"
+git commit -m "done with the body and looks(css)"
 git push
 */
