@@ -5,7 +5,11 @@ body {
     display: flex;
     align-items: center;
     min-height: 100vh;
-    
+    background-image: url(host1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 #quizContainer {
     margin: 0 auto;
@@ -15,6 +19,7 @@ body {
     flex-direction: column;
     align-items: center;
     border-radius: 12px;
+    display: none;
 }
 #progress {
     padding: 6px 6px;
@@ -67,15 +72,43 @@ body {
     border-right: 3px solid rgb(255, 255, 255);
     border-bottom: 3px solid rgb(255, 255, 255);
 }
+/* results styles */
+#resultsPanel {
+    margin: 0 auto;
+    padding: 20px;
+    background-color: crimson;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 12px;
 
-
-
-
+}
+#resultsPanel h1 {
+    color: white;
+    font-weight: bold;
+    
+}
+.score {
+    background-color: rgb(58, 58, 155);
+    padding: .36rem;
+    border-radius: 21px;
+    font-size: 1.5rem;
+    color: aqua;
+}
+#restartBtn {
+    padding: 1rem;
+    border-radius: 12px;
+    font-weight: bold;
+    background-color: blue;
+    color: white;
+    border: 2px solid gray;
+}
 
 
 
 /* 
 git add .
-git commit -m "added the tick and started on JS"
+git commit -m "had forgot the results panel so i added it"
 git push
 */
