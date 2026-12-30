@@ -43,7 +43,6 @@ function showQuestion(){
                 qtn.textContent = "Quiz Complete";
                 choice.textContent = "";
                 scoreBox.textContent = "Score: " + score + " out of " + questions.length;
-                restartQuiz();
                  restartBtn.style.display = "block";
             }
          });
@@ -52,8 +51,6 @@ function showQuestion(){
     
 }
 showQuestion();
-
-function restartQuiz(){
     restartBtn.style.display = "none";
     restartBtn.addEventListener("click", function(){
         currentQtn = 0;
@@ -62,7 +59,7 @@ function restartQuiz(){
         showQuestion();
          restartBtn.style.display = "none";
     })
-}
+
 
 // Then add the last feature, Restart Quiz. Your restartBtn is already selected. A click should put the quiz back as it was at the start:
 
