@@ -4,6 +4,7 @@ let qtn = document.getElementById("qtn");
 let choice = document.getElementById("choice");
 let restartBtn = document.getElementById("restartBtn");
 let resultsPanel = document.getElementById("resultsPanel");
+let scoreBox = document.getElementById("scoreBox");
 
 const questions = [
     {question: "Which tag creates a clickable button", choices: ["<div>", "<br>", "<button>"], answer: 2},
@@ -12,7 +13,7 @@ const questions = [
 ]
 
 let currentQtn = 0;
-
+let score = 0;
 
 function showQuestion(){
     qtn.textContent = questions[currentQtn].question;
@@ -27,13 +28,21 @@ function showQuestion(){
             const answer = questions[currentQtn].answer;
             if(answer === i) {
                 console.log("Correct");
-                currentQtn = currentQtn + 1;
-                showQuestion();
+                score++;
+                scoreBox.textContent = score + " out of " + questions.length;
             }
             else {
-                  console.log("wrong");
-                  currentQtn = currentQtn + 1;
-                  showQuestion();
+                console.log("wrong");
+            }
+            currentQtn++;
+            if(currentQtn < questions.length){
+                showQuestion();
+
+            }
+            else {
+                qtn.textContent = "Quiz Complete";
+                choice.textContent = "";
+
             }
          });
     
@@ -44,11 +53,13 @@ showQuestion();
 
 
 
-// Wrap the lines that draw a question in function showQuestion() { ... }. That's the question text, emptying the box, and your loop. Leave let currentQtn = 0; outside.
-// Call showQuestion(); once at the bottom, so question one appears.
-// In the click listener, after your if / else, add one to currentQtn and call showQuestion() again.
+// In plain words: after the third click there is no next question, so ask before you draw. You don't need a new idea, just an if and .length.
 
-// Predict two things before you run it:
+// Your task, one small step: in the click listener, after currentQtn goes up:
 
-// Why must currentQtn stay outside the function?
-// What happens when you answer the third question? Think about what questions[3] holds, and check the Console.
+// if there's still a question left, call showQuestion()
+// otherwise, just console.log("Quiz finished")
+
+// No score screen yet. Get the ending working first.
+
+// One trap to think about: should your condition use < or <= against questions.length? You met this with loops. Predict what <= would do, then write the one you trust.

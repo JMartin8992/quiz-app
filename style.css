@@ -109,6 +109,6 @@ body {
 
 /* 
 git add .
-git commit -m "added answer reasoning and qtn movement"
+git commit -m "added score movement and stop array from flowing out of place"
 git push
 */
