@@ -40,7 +40,7 @@ body {
     align-items: center;
     width: 100%;
 }
-#choice div {
+#choice button {
     padding: 1rem;
     background-color: white;
     border: 2px solid gray;
@@ -52,11 +52,11 @@ body {
     text-align: center;
     position: relative;
 }
-#choice div:hover {
+#choice button:hover {
     background-color: blue;
     color: white;
 }
-#choice div::after {
+#choice button::after {
     content: "";
     border-right: 3px solid black;
     border-bottom: 3px solid black;
@@ -68,7 +68,7 @@ body {
     transform: rotate(40deg);
     transition: .3s ease;
 }
-#choice div:hover::after {
+#choice button:hover::after {
     border-right: 3px solid rgb(255, 255, 255);
     border-bottom: 3px solid rgb(255, 255, 255);
 }
@@ -109,6 +109,6 @@ body {
 
 /* 
 git add .
-git commit -m "adding JS"
+git commit -m "added loops and buttons instead of divs"
 git push
 */
