@@ -22,7 +22,7 @@ function showQuestion(){
          let choiceBtn = document.createElement("button");
          choiceBtn.textContent = currentChoice[i];
          choice.append(choiceBtn);
-            restartBtn.style.display = "none"; // this will hide the button everytime they bring in new qtns
+            //restartBtn.style.display = "none"; // this will hide the button everytime they bring in new qtns
         
          choiceBtn.addEventListener("click", function(){
             const answer = questions[currentQtn].answer;
@@ -44,6 +44,7 @@ function showQuestion(){
                 choice.textContent = "";
                 scoreBox.textContent = "Score: " + score + " out of " + questions.length;
                 restartQuiz();
+                 restartBtn.style.display = "block";
             }
          });
     
@@ -53,11 +54,13 @@ function showQuestion(){
 showQuestion();
 
 function restartQuiz(){
-    restartBtn.style.display = "block";
+    restartBtn.style.display = "none";
     restartBtn.addEventListener("click", function(){
         currentQtn = 0;
         score = 0;
+        scoreBox.textContent = "Score: 0";
         showQuestion();
+         restartBtn.style.display = "none";
     })
 }
 
